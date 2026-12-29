@@ -1,0 +1,194 @@
+
+/* ===== MAIN BACKGROUND ===== */
+
+.stApp {
+    background: #f1eff5 !important;
+    color: #847eae !important;
+}
+
+/* ===== PAGE SPACING ===== */
+
+.block-container {
+    padding-top: 2rem;
+}
+
+/* ===== MAIN HEADING ===== */
+
+h1 {
+    color: #35204d !important;
+    font-weight: 800 !important;
+}
+
+/* ===== SUBTITLE ===== */
+
+.stApp [data-testid="stMarkdownContainer"] p {
+    color: #c02670;
+}
+
+/* ===== SECTION HEADINGS ===== */
+
+h2, h3 {
+    color: #482653 !important;
+    font-weight: bold !important;
+}
+
+/* ===== VISIBLE DIVIDER LINES ===== */
+
+hr {
+    border: none !important;
+    height: 2px !important;
+    background: #51405f !important;
+    margin-top: 20px !important;
+    margin-bottom: 20px !important;
+}
+
+/* ===== EMPLOYEE DETAILS FORM ===== */
+
+[data-testid="stForm"] {
+    background: #292632 !important;
+    border: 2px solid #111111 !important;
+    border-radius: 16px !important;
+    padding: 22px !important;
+}
+
+/* Form headings and labels */
+
+[data-testid="stForm"] h2,
+[data-testid="stForm"] h3,
+[data-testid="stForm"] label {
+    color: #ffffff !important;
+    font-weight: 600 !important;
+}
+
+/* ===== TOTAL EMPLOYEES AND AVERAGE SALARY ===== */
+
+[data-testid="stMetric"] {
+    background: #292632 !important;
+    border: 2px solid #111111 !important;
+    border-radius: 15px !important;
+    padding: 20px !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Metric labels */
+
+[data-testid="stMetricLabel"],
+[data-testid="stMetricLabel"] p {
+    color: #f8dce9 !important;
+}
+
+/* Metric values */
+
+[data-testid="stMetricValue"] {
+    color: #ffffff !important;
+    font-weight: bold !important;
+}
+
+/* ===== NUMBER INPUT BOXES ===== */
+
+[data-testid="stNumberInput"] [data-baseweb="input"] {
+    background: #ffffff !important;
+    border: 2px solid #292632 !important;
+    border-radius: 9px !important;
+    box-shadow: none !important;
+}
+
+[data-testid="stNumberInput"] input {
+    color: #222222 !important;
+    background: #ffffff !important;
+}
+
+/* ===== DROPDOWN BOXES ===== */
+
+[data-testid="stSelectbox"] [data-baseweb="select"] > div {
+    background: #ffffff !important;
+    border: 2px solid #292632 !important;
+    border-radius: 9px !important;
+    box-shadow: none !important;
+}
+
+[data-testid="stSelectbox"] [data-baseweb="select"] * {
+    color: #222222 !important;
+}
+
+/* ===== INPUT FOCUS ===== */
+
+[data-testid="stNumberInput"] [data-baseweb="input"]:focus-within,
+[data-testid="stSelectbox"] [data-baseweb="select"]:focus-within {
+    border: 2px solid #e91e63 !important;
+    box-shadow: 0 0 5px #e91e63 !important;
+}
+
+/* ===== PREDICT BUTTON ===== */
+
+.stButton > button {
+    background: #d81b60 !important;
+    color: #ffffff !important;
+    border: 2px solid #292632 !important;
+    border-radius: 12px !important;
+    font-weight: bold !important;
+    padding: 12px !important;
+    width: 100% !important;
+}
+
+/* Button Hover */
+
+.stButton > button:hover {
+    background: #ad1457 !important;
+    color: white !important;
+}
+
+/* ===== PREDICTION RESULT ===== */
+
+.result {
+    background: #292632 !important;
+    border: 2px solid #111111 !important;
+    border-radius: 16px !important;
+    padding: 25px !important;
+    text-align: center !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.result h3 {
+    color: #f8dce9 !important;
+}
+
+.result h1 {
+    color: #ff70a6 !important;
+}
+
+/* ===== SUCCESS MESSAGE ===== */
+
+.stAlert {
+    border-radius: 12px !important;
+    border: 2px solid #292632 !important;
+}
+
+/* All headings and labels - White Color */
+
+/* Total Employees and Average Salary */
+[data-testid="stMetricLabel"],
+[data-testid="stMetricLabel"] p {
+    color: #ffffff !important;
+    font-weight: bold !important;
+}
+
+/* Employee Details Input Labels */
+[data-testid="stForm"] label,
+[data-testid="stForm"] label p {
+    color: #ffffff !important;
+    font-weight: bold !important;
+}
+
+/* Section headings */
+[data-testid="stForm"] h2,
+[data-testid="stForm"] h3 {
+    color: #ffffff !important;
+}
+
+/* Age, Education, Department, Job Role etc. */
+[data-testid="stNumberInput"] label,
+[data-testid="stSelectbox"] label {
+    color: #ffffff !important;
+    font-weight: bold !important;
+}
